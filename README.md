@@ -226,6 +226,11 @@ Unfortunately we don't have the capacity to actively support this repo. We also 
 4. For commercial use cases, you may use **“[silma-ref-voice-commercial.wav](https://github.com/SILMA-AI/silma-tts/blob/main/src/silma_tts/infer/ref_audio_samples/silma-ref-voice-commercial.wav)”** or any other voice file for which you have an appropriate license. You may use this reference voice for any commercial use case **solely as a reference voice** for SILMA TTS v1. All other uses are prohibited. Reference text/transcript: ويدقق النظر في القرآن الكريم وسائر الكتب السماوية ويتبع مسالك الرسل العظام عليهم الصلاة والسلام.
 
 
+### Are you building an app or generating videos locally?
+Use the form below to contact us. We offer smaller, faster, commercial models designed to run locally—available for a one-time payment.
+[Contact Form](https://app.silma.ai/survey?survey_id=Xk2mK8xWPcaZp0_zZQt72aUtYRK6GwaJ5xvaEC9YAsk)
+
+
 ## Disclaimer
 **Please use the model responsibly.** By using this voice cloning ability, you agree to the following rules:
 
