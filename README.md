@@ -222,7 +222,8 @@ Unfortunately we don't have the capacity to actively support this repo. We also 
 ## License
 1. Code: MIT License
 2. Model Weights: Apache-2.0 License
-3. Default reference voice: **Do not use commercially** — for demonstration purposes only. For commercial use cases, you may use **“silma-ref-voice-commercial.wav”** or any other voice file for which you have an appropriate license.
+3. Default reference voice: **Do not use commercially** — for demonstration purposes only. 
+4. For commercial use cases, you may use **“[silma-ref-voice-commercial.wav](https://github.com/SILMA-AI/silma-tts/blob/main/src/silma_tts/infer/ref_audio_samples/silma-ref-voice-commercial.wav)”** or any other voice file for which you have an appropriate license. You may use this reference voice for any commercial use case **solely as a reference voice** for SILMA TTS v1. All other uses are prohibited. Reference text/transcript: ويدقق النظر في القرآن الكريم وسائر الكتب السماوية ويتبع مسالك الرسل العظام عليهم الصلاة والسلام.
 
 
 ## Disclaimer
